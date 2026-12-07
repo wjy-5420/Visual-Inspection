@@ -1,0 +1,2 @@
+split,n_samples,mean_full_pipeline_ms,p95_full_pipeline_ms,full_pipeline_fps,saved_feature_prediction_agreement,measurement_scope
+Test,200,7.8860799992253305,8.68890499259578,126.80571337067751,1.0,raw image read + preprocessing + brightness/LBP/Sobel/HOG + SVM prediction

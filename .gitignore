@@ -1,0 +1,26 @@
+# Publish only the reviewed project files in this workspace
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/casting-presentation-8slide.html
+!/casting-train-val-one-page.html
+!/요구명세서.md
+!/설계명세서.md
+!/주조검사기_요구설계명세서_포트폴리오.docx
+!/docs/
+!/notebooks/
+!/results/
+!/portfolio_assets/
+notebooks/data/
+notebooks/runs/
+notebooks/.ipynb_checkpoints/
+results/*
+!results/final_project/
+**/__pycache__/
+*.pyc
+*.pt
+*.pth
+*.joblib
+.env
+.env.*

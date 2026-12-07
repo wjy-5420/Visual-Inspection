@@ -1,0 +1,15 @@
+# Main packages used by the project_final notebooks.
+# Exact versions were not recorded for every notebook; see README.md.
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-image
+scikit-learn
+lightgbm
+torch
+torchvision
+Pillow
+joblib
+jupyterlab
+ipykernel

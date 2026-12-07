@@ -1,0 +1,2 @@
+split,n_samples,mean_full_pipeline_ms,full_pipeline_fps,source,measurement_scope
+Test,1093,8.07,123.88,user-provided updated measurement,raw image read + preprocessing + feature extraction + SVM prediction

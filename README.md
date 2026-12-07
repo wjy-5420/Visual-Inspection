@@ -6,7 +6,8 @@
 
 ## 바로 보기
 
-- [개인 포트폴리오](docs/portfolio.md)
+- [개인 포트폴리오 PPT 다운로드](docs/portfolio.pptx)
+- [개인 포트폴리오 웹 문서](docs/portfolio.md)
 - [최종 팀 발표 HTML, 8장](casting-presentation-8slide.html) — 파일을 내려받아 브라우저에서 열기
 - [모델 Train/Validation 비교](casting-train-val-one-page.html)
 - [요구명세서](요구명세서.md), [설계명세서](설계명세서.md)
@@ -59,4 +60,4 @@ Python 3 환경에서 `pip install -r requirements.txt`로 주요 패키지를 �
 
 공개 데이터셋의 오프라인 분류 실험입니다. 실제 생산라인 배치 결과는 아닙니다. 근사 중복 그룹 분할, 조도 기준값을 최종 Train에서만 추정하는 재평가, 불량 누락 사례 분석과 재검 보조를 후속 과제로 남겼습니다.
 
-현재 개인 PPT는 클라우드 편집본으로 별도 관리하며 이 저장소에는 PPT 파일이 포함되지 않습니다. 저장소의 개인 포트폴리오는 위 Markdown 문서에서 확인할 수 있습니다.
+개인 PPT는 사용자가 제공한 최종 파일을 그대로 수록했습니다. 위 PPT 링크에서 다운로드할 수 있습니다.
